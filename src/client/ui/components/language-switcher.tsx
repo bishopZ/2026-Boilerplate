@@ -31,6 +31,8 @@ export const LanguageSwitcher = () => {
         fontSize: '14px',
         cursor: 'pointer',
         color: 'inherit',
+        whiteSpace: 'nowrap',
+        flexShrink: 0,
       }}
     >
       {SUPPORTED_LOCALES.map((code) => (
